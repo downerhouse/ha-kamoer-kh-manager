@@ -1,0 +1,12 @@
+# Replace the sample entity IDs before saving this manual card.
+type: entities
+title: Reef KH Manager
+entities:
+  - sensor.reef_kh
+  - sensor.reef_ph
+  - sensor.reef_last_test_start
+  - sensor.reef_next_test
+  - binary_sensor.reef_data_valid
+  - binary_sensor.reef_device_error
+  - binary_sensor.reef_calibration_required
+  - sensor.reef_estimated_tests_remaining

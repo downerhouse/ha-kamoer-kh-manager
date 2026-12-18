@@ -1,0 +1,15 @@
+# Paste into the YAML editor for one Home Assistant automation.
+# Replace both example entity IDs with those for one aquarium.
+alias: Reef - KH Manager needs attention
+triggers:
+  - trigger: state
+    entity_id:
+      - binary_sensor.reef_calibration_required
+      - binary_sensor.reef_device_error
+    to: "on"
+actions:
+  - action: persistent_notification.create
+    data:
+      title: "{{ trigger.to_state.name }}"
+      message: "{{ trigger.to_state.attributes.active_issues | join(', ') }}"
+mode: queued

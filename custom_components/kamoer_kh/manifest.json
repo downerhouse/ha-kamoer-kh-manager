@@ -1,0 +1,22 @@
+{
+  "domain": "kamoer_kh",
+  "name": "Kamoer KH Manager",
+  "version": "0.2.7",
+  "config_flow": true,
+  "dependencies": [
+    "bluetooth"
+  ],
+  "bluetooth": [
+    {
+      "local_name": "KAMOER_KH_*",
+      "connectable": true
+    }
+  ],
+  "iot_class": "local_polling",
+  "requirements": [],
+  "codeowners": [
+    "@downerhouse"
+  ],
+  "documentation": "https://github.com/downerhouse/ha-kamoer-kh-manager",
+  "issue_tracker": "https://github.com/downerhouse/ha-kamoer-kh-manager/issues"
+}

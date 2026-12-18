@@ -1,0 +1,33 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Select KH Manager",
+        "data": {
+          "address": "Device"
+        }
+      },
+      "confirm": {
+        "title": "Add KH Manager",
+        "description": "Connect to the KH Manager using local Bluetooth."
+      }
+    },
+    "abort": {
+      "already_configured": "Device already configured",
+      "no_devices": "No unconfigured KH Managers found"
+    }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "title": "Polling settings",
+        "description": "Settings apply at the next retrieval. All intervals are in minutes. Manual refreshes are limited to one per minute.",
+        "data": {
+          "normal_interval": "Normal polling interval (10\u2013360 min)",
+          "post_test_delay": "Post-test retrieval delay (40\u2013120 min)",
+          "retry_interval": "Retry interval (5\u201360 min)"
+        }
+      }
+    }
+  }
+}
